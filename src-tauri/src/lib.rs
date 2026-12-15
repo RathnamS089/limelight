@@ -1287,7 +1287,7 @@ pub fn run() {
         .expect("error while building ZURI")
         .run(move |app, event| {
             // The last window closed (code None, not an explicit quit): stay in the tray.
-            if let RunEvent::ExitRequested { code: None, api, .. } = event
+            if let RunEvent::ExitRequested { code: None, ref api, .. } = event
                 && state_for_exit
                     .lock()
                     .map(|g| g.settings.minimize_to_tray)
