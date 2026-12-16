@@ -5955,7 +5955,7 @@ dependencies = [
 
 [[package]]
 name = "zuri-atomberg"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -5965,7 +5965,7 @@ dependencies = [
 
 [[package]]
 name = "zuri-cast"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "cpal",
  "getrandom 0.3.4",
@@ -5980,7 +5980,7 @@ dependencies = [
 
 [[package]]
 name = "zuri-core"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "if-addrs 0.16.0",
  "mdns-sd",
@@ -5996,7 +5996,7 @@ dependencies = [
 
 [[package]]
 name = "zuri-platform"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "bytemuck",
  "directories",
@@ -6014,7 +6014,7 @@ dependencies = [
 
 [[package]]
 name = "zuri-tauri"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "chrono",
  "serde",
